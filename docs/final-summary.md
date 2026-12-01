@@ -1,0 +1,1 @@
+Conduit Autoclave is a 2D browser-based game developed using HTML, CSS, and JavaScript. It includes robot movement, two levels, target collection, scoring, obstacles, timers, sound effects, mission completion, game over, and restart features.
